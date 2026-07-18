@@ -1,7 +1,2 @@
 __pycache__/
 *.py[cod]
-
-# Local symlinks
-accounting_pdf_reports/accounting_pdf_reports
-om_account_accountant/om_account_accountant
-om_account_asset/om_account_asset
